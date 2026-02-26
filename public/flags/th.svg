@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 32">
+  <!-- Red stripe (top) -->
+  <rect y="0" width="48" height="5.333" fill="#A51931"/>
+  <!-- White stripe -->
+  <rect y="5.333" width="48" height="5.333" fill="#FFFFFF"/>
+  <!-- Blue stripe (center, double width) -->
+  <rect y="10.667" width="48" height="10.667" fill="#2D2A4A"/>
+  <!-- White stripe -->
+  <rect y="21.333" width="48" height="5.333" fill="#FFFFFF"/>
+  <!-- Red stripe (bottom) -->
+  <rect y="26.667" width="48" height="5.333" fill="#A51931"/>
+</svg>

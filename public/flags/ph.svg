@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 32">
+  <!-- Blue top half -->
+  <rect width="48" height="16" fill="#0038A8"/>
+  <!-- Red bottom half -->
+  <rect y="16" width="48" height="16" fill="#CE1126"/>
+  <!-- White triangle on the hoist side -->
+  <polygon points="0,0 20,16 0,32" fill="#FFFFFF"/>
+  <!-- Golden sun (8 rays) in the center of the triangle -->
+  <circle cx="7.5" cy="16" r="2.2" fill="#FCD116"/>
+  <polygon points="7.5,12.5 7.8,14.8 7.2,14.8" fill="#FCD116"/>
+  <polygon points="7.5,19.5 7.8,17.2 7.2,17.2" fill="#FCD116"/>
+  <polygon points="4,16 6.3,15.7 6.3,16.3" fill="#FCD116"/>
+  <polygon points="11,16 8.7,15.7 8.7,16.3" fill="#FCD116"/>
+  <polygon points="5,13.5 6.5,15.2 6.1,15.6" fill="#FCD116"/>
+  <polygon points="10,18.5 8.5,16.8 8.9,16.4" fill="#FCD116"/>
+  <polygon points="10,13.5 8.5,15.2 8.9,15.6" fill="#FCD116"/>
+  <polygon points="5,18.5 6.5,16.8 6.1,16.4" fill="#FCD116"/>
+  <!-- 3 golden stars at triangle corners -->
+  <polygon points="3,3 3.4,4.2 4.7,4.2 3.6,5 4,6.2 3,5.4 2,6.2 2.4,5 1.3,4.2 2.6,4.2" fill="#FCD116"/>
+  <polygon points="3,29 3.4,30.2 4.7,30.2 3.6,31 4,32.2 3,31.4 2,32.2 2.4,31 1.3,30.2 2.6,30.2" fill="#FCD116"/>
+  <polygon points="16,16 16.4,17.2 17.7,17.2 16.6,18 17,19.2 16,18.4 15,19.2 15.4,18 14.3,17.2 15.6,17.2" fill="#FCD116"/>
+</svg>

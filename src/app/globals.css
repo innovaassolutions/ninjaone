@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ninja-navy: #09344f;
+  --color-ninja-navy-secondary: #0d2d44;
+  --color-ninja-green: #04FF88;
+  --color-ninja-cyan: #55ebff;
+  --color-ninja-blue: #007da5;
+  --color-ninja-deep: #004668;
+  --color-ninja-light: #f4f8f8;
+  --color-ninja-border: #e9eded;
+
+  --font-geologica: "Geologica", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-geologica);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Animated gradient for hero */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #09344f 0%, #0d2d44 25%, #004668 50%, #09344f 75%, #0d2d44 100%);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+}
+
+/* Fade in on scroll animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  opacity: 0;
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+/* Staggered delays */
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }
+
+/* Tree connector lines */
+.tree-line {
+  position: relative;
+}
+.tree-line::before {
+  content: '';
+  position: absolute;
+  left: -20px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #04FF88;
+}
+.tree-line::after {
+  content: '';
+  position: absolute;
+  left: -20px;
+  top: 50%;
+  width: 20px;
+  height: 2px;
+  background: #04FF88;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f4f8f8;
+}
+::-webkit-scrollbar-thumb {
+  background: #007da5;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #004668;
+}
